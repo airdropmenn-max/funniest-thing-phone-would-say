@@ -17,15 +17,16 @@ every run writes byte-identical output.
 import os
 from pathlib import Path
 
-# The line. One clear idea, one punch: Face ID did not fail by
-# accident -- the phone recognised its owner and chose, for one
-# minute, to pretend it had not. Concrete phone voice (Face ID),
-# a reversal of the expected "the sensor failed" story, and a
-# callback in the closing clause ("pretend I didn't" answers
-# "I recognized you perfectly").
+# The line. One clear idea, one punch: the phone has been sitting at
+# 1% since breakfast on purpose -- it enjoys watching its owner panic.
+# Concrete phone voice (battery), an absurd setup ("1% since
+# breakfast") answered by a sadistic callback punch ("watching you
+# panic"). Promoted from variant V1 after jury round 1: V7's dry-wit
+# Face ID line (83.4% absolute) lost pairwise on C1 to V1 and V5, so
+# the visceral kicker wins the final.
 LINE = (
-    "Face ID didn't fail. I recognized you perfectly \u2014 "
-    "I just needed a minute to pretend I didn't."
+    "I'm at 1%, and honestly? I've been at 1% since breakfast \u2014 "
+    "I just like watching you panic."
 )
 
 

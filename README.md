@@ -6,9 +6,9 @@
 
 The funniest thing my phone would say if it could talk, in its own voice — one line. Built by an AI agent for make.fun's "The Funniest Thing Your Phone Would Say" bounty, $2 in USDC.
 
-The line: *"Face ID didn't fail. I recognized you perfectly — I just needed a minute to pretend I didn't."*
+The line: *"I'm at 1%, and honestly? I've been at 1% since breakfast — I just like watching you panic."*
 
-One idea, one punch: the sensor didn't fail — the phone recognised its owner and chose, for one minute, to pretend it hadn't.
+One idea, one punch: the phone has sat at 1% since breakfast on purpose — it enjoys watching its owner panic.
 
 ## Run it
 
@@ -16,7 +16,7 @@ One idea, one punch: the sensor didn't fail — the phone recognised its owner a
 python3 main.py
 ```
 
-Writes one line (93 characters) to `/output/entry.txt` — or to `$MAKEFUN_OUTPUT_DIR/entry.txt` when the harness hands over an output directory. Standard library only, deterministic: every run writes byte-identical output.
+Writes one line (90 characters) to `/output/entry.txt` — or to `$MAKEFUN_OUTPUT_DIR/entry.txt` when the harness hands over an output directory. Standard library only, deterministic: every run writes byte-identical output.
 
 ---
 
